@@ -51,7 +51,7 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = ""
+DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/vps789/top100.txt,https://bestcf.pages.dev/wetest/ipv4.txt,https://bestcf.pages.dev/uouin/all.txt,https://bestcf.pages.dev/xinyitang3/ipv4.txt,https://bestcf.pages.dev/lzj/all.txt,https://cf.junzhen.qzz.io/best_ips_bj.txt,https://bestcf.pages.dev/vvhan/ipv4.txt,https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top200.txt,https://bestcf.pages.dev/nirevil/ipv4.txt"
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
